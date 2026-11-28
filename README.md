@@ -14,7 +14,7 @@ I design tools for working with data and AI, and build prototypes to explore how
 
 <h2 align="center">Stack</h2>
 
-<p>
+<p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/githubcopilot/F0F6FC"><img src="https://cdn.simpleicons.org/githubcopilot/24292F" width="36" height="36" alt="GitHub Copilot" title="GitHub Copilot"></picture> &nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://anthropic.gallerycdn.vsassets.io/extensions/anthropic/claude-code/2.1.332/1795570450188/Microsoft.VisualStudio.Services.Icons.Default"><img src="https://anthropic.gallerycdn.vsassets.io/extensions/anthropic/claude-code/2.1.332/1795570450188/Microsoft.VisualStudio.Services.Icons.Default" width="36" height="36" alt="Claude Code" title="Claude Code"></picture> &nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://devicons.io/devicons/icons/codex-icon.svg"><img src="https://devicons.io/devicons/icons/codex-icon.svg" width="36" height="36" alt="Codex" title="Codex"></picture> &nbsp;
