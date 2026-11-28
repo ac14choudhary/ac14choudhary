@@ -21,21 +21,11 @@ I design tools for working with data and AI, and build prototypes to explore how
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://anthropic.gallerycdn.vsassets.io/extensions/anthropic/claude-code/2.1.332/1795570450188/Microsoft.VisualStudio.Services.Icons.Default"><img src="https://anthropic.gallerycdn.vsassets.io/extensions/anthropic/claude-code/2.1.332/1795570450188/Microsoft.VisualStudio.Services.Icons.Default" width="36" height="36" alt="Claude Code" title="Claude Code"></picture> &nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://devicons.io/devicons/icons/codex-icon.svg"><img src="https://devicons.io/devicons/icons/codex-icon.svg" width="36" height="36" alt="Codex" title="Codex"></picture> &nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e1/0f/61/e10f6152-c3a7-e782-d71d-5ca28ef4ecf5/app-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/100x100bb.jpg"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e1/0f/61/e10f6152-c3a7-e782-d71d-5ca28ef4ecf5/app-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/100x100bb.jpg" width="36" height="36" alt="Grok Bot" title="Grok Bot"></picture>
-</p>
-
-<h3>Design</h3>
-
-<p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" width="36" height="36" alt="Figma" title="Figma"></picture> &nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://framerusercontent.com/images/FSsYG2seqqLjyfBuDVWltK1xYs.png"><img src="https://framerusercontent.com/images/FSsYG2seqqLjyfBuDVWltK1xYs.png" width="36" height="36" alt="Rive" title="Rive"></picture> &nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devicons/devicon/master/icons/blender/blender-original.svg"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/blender/blender-original.svg" width="36" height="36" alt="Blender" title="Blender"></picture> &nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devicons/devicon/master/icons/illustrator/illustrator-original.svg"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/illustrator/illustrator-original.svg" width="36" height="36" alt="Illustrator" title="Illustrator"></picture> &nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-original.svg"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-original.svg" width="36" height="36" alt="Photoshop" title="Photoshop"></picture>
-</p>
-
-<h3>Technical</h3>
-
-<p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="36" height="36" alt="JavaScript" title="JavaScript"></picture> &nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devicons/devicon/master/icons/reactnative/reactnative-original.svg"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/reactnative/reactnative-original.svg" width="36" height="36" alt="React Native" title="React Native"></picture> &nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/redux/BE9EF8"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" width="36" height="36" alt="Redux" title="Redux"></picture> &nbsp;
