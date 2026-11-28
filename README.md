@@ -46,7 +46,7 @@ I design tools for working with data and AI, and build prototypes to explore how
 
 <h2>GitHub contributions</h2>
 
-<p>
+<p align="center">
   <a href="https://github.com/ac14choudhary#contributions">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ac14choudhary&amp;disable_animations=true&amp;hide_border=true&amp;background=171513&amp;ring=EAAE89&amp;fire=EAAE89&amp;currStreakNum=F8EEE4&amp;currStreakLabel=F8EEE4&amp;sideNums=F8EEE4&amp;sideLabels=F8EEE4&amp;dates=C7B8AC&amp;stroke=533F34">
