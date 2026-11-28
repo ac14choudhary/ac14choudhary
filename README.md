@@ -12,7 +12,7 @@ I design tools for working with data and AI, and build prototypes to explore how
 
 <p align="center">Product design &nbsp;·&nbsp; Interactive prototyping &nbsp;·&nbsp; Cross-functional collaboration</p>
 
-<h2 align="center">Stack</h2>
+<br/>
 
 <p align="center">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/githubcopilot/F0F6FC"><img src="https://cdn.simpleicons.org/githubcopilot/24292F" width="36" height="36" alt="GitHub Copilot" title="GitHub Copilot"></picture> &nbsp;
@@ -32,7 +32,7 @@ I design tools for working with data and AI, and build prototypes to explore how
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/mysql/84C8E4"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="36" height="36" alt="MySQL" title="MySQL"></picture>
 </p>
 
-<h2 align="center">GitHub contributions</h2>
+<br/>
 
 <p align="center">
   <a href="https://github.com/ac14choudhary#contributions">
