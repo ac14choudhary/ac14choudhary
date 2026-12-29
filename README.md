@@ -37,8 +37,8 @@ I design tools for working with data and AI, and build prototypes to explore how
 <p align="center">
   <a href="https://github.com/ac14choudhary#contributions">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ac14choudhary&amp;disable_animations=true&amp;hide_border=true&amp;background=171513&amp;ring=EAAE89&amp;fire=EAAE89&amp;currStreakNum=F8EEE4&amp;currStreakLabel=F8EEE4&amp;sideNums=F8EEE4&amp;sideLabels=F8EEE4&amp;dates=C7B8AC&amp;stroke=533F34">
-      <img alt="GitHub contribution statistics: total contributions, current streak, and longest streak" width="495" src="https://streak-stats.demolab.com/?user=ac14choudhary&amp;disable_animations=true&amp;hide_border=true&amp;background=FAF5EF&amp;ring=9D482E&amp;fire=9D482E&amp;currStreakNum=231B17&amp;currStreakLabel=231B17&amp;sideNums=231B17&amp;sideLabels=231B17&amp;dates=625247&amp;stroke=D9CABD">
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=ac14choudhary&amp;disable_animations=true&amp;hide_border=true&amp;background=00000000&amp;ring=EAAE89&amp;fire=EAAE89&amp;currStreakNum=F8EEE4&amp;currStreakLabel=F8EEE4&amp;sideNums=F8EEE4&amp;sideLabels=F8EEE4&amp;dates=C7B8AC&amp;stroke=533F34">
+      <img alt="GitHub contribution statistics: total contributions, current streak, and longest streak" width="495" src="https://streak-stats.demolab.com/?user=ac14choudhary&amp;disable_animations=true&amp;hide_border=true&amp;background=00000000&amp;ring=9D482E&amp;fire=9D482E&amp;currStreakNum=231B17&amp;currStreakLabel=231B17&amp;sideNums=231B17&amp;sideLabels=231B17&amp;dates=625247&amp;stroke=D9CABD">
     </picture>
   </a>
 </p>
